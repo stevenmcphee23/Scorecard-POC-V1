@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Incubator Scorecard",
+  "description": "An application for business users to score, classify, and visualize AI use-case proposals. It features configurable weighting, automated prioritization, and an impact-versus-effort matrix to help enterprises rank AI initiatives.",
+  "requestFramePermissions": []
+}
